@@ -1,220 +1,402 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Larcarlos Tech World — technology, artificial intelligence, innovation, learning, and opportunity.">
 <title>Larcarlos Tech World</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --blue: #1685ff;
+    --light-blue: #59b9ff;
+    --dark: #070d1a;
+    --card: #101d38;
+    --text: #ffffff;
+    --muted: #b9c7dd;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #070d1a;
-  color: #ffffff;
-  line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--dark);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
 }
 
 header {
-  background: #050b18;
-  border-bottom: 2px solid #1683ff;
-  padding: 25px 15px;
-  text-align: center;
+    background: rgba(7,13,26,0.97);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--blue);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
-  color: #1683ff;
-  font-size: 28px;
-  font-weight: bold;
-  margin-bottom: 15px;
+    color: var(--blue);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--blue);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    padding: 8px 13px;
+    border-radius: 8px;
 }
 
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 18px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-  color: #1683ff;
+    color: var(--light-blue);
 }
 
 section {
-  padding: 65px 20px;
-  text-align: center;
+    padding: 80px 20px;
+    scroll-margin-top: 90px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
 }
 
 .hero {
-  background: linear-gradient(135deg, #10264b, #070d1a);
-  padding: 80px 20px;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+    radial-gradient(circle at top, #153d75, transparent 60%),
+    linear-gradient(135deg, #071226, #101d38);
+}
+
+.hero-content {
+    max-width: 900px;
 }
 
 .hero h1 {
-  color: #1683ff;
-  font-size: 45px;
-  margin-bottom: 20px;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    line-height: 1.15;
+    color: var(--blue);
+    margin-bottom: 25px;
 }
 
 .hero h2 {
-  color: #55b8ff;
-  margin-bottom: 25px;
+    color: var(--light-blue);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 25px;
 }
 
 .hero p {
-  max-width: 800px;
-  margin: auto;
-  font-size: 20px;
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 8px;
+    border: 2px solid var(--blue);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
 }
 
 .section-title {
-  color: #1683ff;
-  font-size: 34px;
-  margin-bottom: 20px;
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--blue);
+    margin-bottom: 15px;
 }
 
-.section-description {
-  max-width: 800px;
-  margin: 0 auto 35px;
-  color: #d5e2f4;
-  font-size: 18px;
+.section-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: var(--muted);
 }
 
-.button {
-  display: inline-block;
-  background: #1683ff;
-  color: white;
-  padding: 15px 25px;
-  margin: 12px 8px;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 12px;
-  transition: 0.3s;
+.dark-section {
+    background: #0b1427;
 }
 
-.button:hover {
-  background: #0066cc;
-  transform: translateY(-3px);
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 22px;
-  max-width: 1150px;
-  margin: auto;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
 }
 
 .card {
-  background: #101d38;
-  border: 1px solid #1683ff;
-  border-radius: 16px;
-  padding: 28px 20px;
-  transition: 0.3s;
+    background: var(--card);
+    border: 1px solid #243a61;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 0 20px rgba(22, 131, 255, 0.2);
+    transform: translateY(-5px);
+    border-color: var(--blue);
+    box-shadow: 0 8px 30px rgba(22,133,255,0.12);
 }
 
 .card h3 {
-  color: #55b8ff;
-  font-size: 22px;
-  margin-bottom: 12px;
+    color: var(--light-blue);
+    margin-bottom: 12px;
+    font-size: 1.3rem;
 }
 
 .card p {
-  color: #e1e9f5;
-  margin-bottom: 15px;
+    color: var(--muted);
 }
 
-.card a {
-  display: inline-block;
-  color: #55b8ff;
-  font-weight: bold;
-  text-decoration: none;
-  margin-top: 10px;
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
 }
 
-.card a:hover {
-  color: white;
+.about-box {
+    background: linear-gradient(135deg, #101d38, #0a1930);
+    border: 1px solid #23436c;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
 }
 
-.about {
-  background: #0b1427;
-}
-
-.services {
-  background: #070d1a;
-}
-
-.projects {
-  background: #0b1427;
-}
-
-.learning {
-  background: #070d1a;
-}
-
-.contact {
-  background: #0b1427;
+.about-box p {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin: 15px 0;
 }
 
 .highlight {
-  color: #55b8ff;
-  font-weight: bold;
+    color: var(--light-blue);
+    font-weight: bold;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card .btn {
+    margin: 15px 0 0;
+    align-self: flex-start;
+}
+
+.store-card {
+    text-align: center;
+}
+
+.price {
+    color: var(--light-blue);
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.cart-status {
+    background: #10284a;
+    border: 1px solid var(--blue);
+    border-radius: 12px;
+    text-align: center;
+    padding: 18px;
+    margin-bottom: 25px;
+    color: var(--light-blue);
+    font-weight: bold;
+}
+
+.learning-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.learning-item {
+    background: var(--card);
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.learning-item h3 {
+    color: var(--light-blue);
+}
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    background: var(--card);
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #23436c;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin: 12px 0;
 }
 
 footer {
-  background: #050b18;
-  text-align: center;
-  padding: 25px 15px;
-  border-top: 2px solid #1683ff;
-  color: #b7c8df;
+    background: #040811;
+    border-top: 2px solid var(--blue);
+    padding: 35px 20px;
+    text-align: center;
 }
 
 footer p {
-  margin: 5px 0;
+    color: var(--muted);
+    margin: 8px 0;
 }
 
-@media (max-width: 600px) {
-  .hero h1 {
-    font-size: 36px;
-  }
+footer .logo {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
 
-  .section-title {
-    font-size: 29px;
-  }
+#message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--blue);
+    padding: 15px 25px;
+    border-radius: 12px;
+    display: none;
+    z-index: 2000;
+    box-shadow: 0 5px 25px #000;
+    text-align: center;
+    max-width: 90%;
+}
 
-  nav {
-    gap: 12px;
-  }
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
 
-  nav a {
-    font-size: 15px;
-  }
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #080f20;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 2px solid var(--blue);
+        gap: 15px;
+    }
 
-  section {
-    padding: 50px 15px;
-  }
+    nav.active {
+        display: flex;
+    }
 
-  .hero p {
-    font-size: 18px;
-  }
+    nav a {
+        display: block;
+        padding: 8px;
+        font-size: 1.1rem;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    section {
+        padding: 60px 18px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .logo {
+        font-size: 1.15rem;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .about-box,
+    .contact-box,
+    .card {
+        padding: 22px;
+    }
 }
 </style>
 </head>
@@ -222,342 +404,521 @@ footer p {
 <body>
 
 <header>
-  <div class="logo">Larcarlos Tech World 💻</div>
+    <div class="nav-container">
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#store">Store</a>
-    <a href="#projects">Projects</a>
-    <a href="#learning">Learning</a>
-    <a href="#contact">Contact</a>
-  </nav>
+        <a href="#home" class="logo">
+            Larcarlos Tech World <span>💻</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#store">Store</a>
+            <a href="#projects">Projects</a>
+            <a href="#learning">Learning</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
 </header>
 
 <!-- HOME -->
 
 <section class="hero" id="home">
+    <div class="hero-content">
 
-  <h1>Larcarlos Tech World 🚀</h1>
+        <h1>Larcarlos Tech World 🚀</h1>
 
-  <h2>Learned Today — Build Tomorrow.</h2>
+        <h2>Learned Today — Build Tomorrow.</h2>
 
-  <p>
-    A technology company built to help everyone.
-    Bringing people, knowledge, and technology together
-    to create opportunities for tomorrow.
-  </p>
+        <p>
+            A technology company built to help everyone.
+            Bringing people, knowledge, and technology together
+            to create opportunities for tomorrow.
+        </p>
 
-  <a href="#services" class="button">
-    Explore Our Services 🚀
-  </a>
+        <a href="#services" class="btn">Explore Our Services</a>
 
-  <a href="#about" class="button">
-    Discover Our Mission
-  </a>
+        <a href="#projects" class="btn btn-outline">Discover Our Projects</a>
 
+    </div>
 </section>
 
 <!-- ABOUT -->
 
-<section class="about" id="about">
+<section id="about">
+    <div class="container">
 
-  <h2 class="section-title">About Us</h2>
+        <h2 class="section-title">About Larcarlos Tech World</h2>
 
-  <p class="section-description">
-    Larcarlos Tech World is a technology company focused on
-    learning, innovation, creativity, and helping people.
-    We believe technology can open doors, create opportunities,
-    and help build a better future.
-  </p>
+        <p class="section-intro">
+            Building knowledge, technology, opportunity,
+            and a better future.
+        </p>
 
-  <p class="section-description">
-    Our mission is to bring technology, artificial intelligence,
-    education, business, and people together.
-    We are learning today so we can build tomorrow.
-  </p>
+        <div class="about-box">
 
+            <h3 class="highlight">Our Mission</h3>
+
+            <p>
+                Larcarlos Tech World is being built to bring technology
+                and opportunities to people everywhere.
+                Our goal is to make technology easier to understand,
+                help people learn new skills, and develop innovative
+                ideas that can make a difference.
+            </p>
+
+            <p>
+                We believe that learning something today can help
+                somebody build a better tomorrow.
+            </p>
+
+            <h3 class="highlight">Our Vision</h3>
+
+            <p>
+                To grow into a technology company focused on
+                artificial intelligence, computers, cybersecurity,
+                vehicles, smart devices, education, innovation,
+                and helping people.
+            </p>
+
+        </div>
+
+    </div>
 </section>
 
 <!-- SERVICES -->
 
-<section class="services" id="services">
+<section id="services" class="dark-section">
+    <div class="container">
 
-  <h2 class="section-title">Our Services 💻</h2>
+        <h2 class="section-title">Our Services</h2>
 
-  <p class="section-description">
-    Larcarlos Tech World is working toward providing
-    technology services, innovative solutions, and
-    opportunities to help individuals and businesses.
-  </p>
+        <p class="section-intro">
+            Technology services and solutions designed
+            to help individuals and businesses.
+        </p>
 
-  <div class="cards">
+        <div class="grid">
 
-    <div class="card">
-      <h3>🤖 Artificial Intelligence</h3>
-      <p>
-        AI tools, automation concepts, intelligent assistants,
-        and technology solutions designed to make everyday
-        tasks easier.
-      </p>
-      <a href="#projects">Explore AI Projects →</a>
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Website Development</h3>
+                <p>
+                    Website design, online presence, business pages,
+                    and digital projects.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    AI concepts, assistants, automation,
+                    smart tools, and future technology.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>Cybersecurity</h3>
+                <p>
+                    Learning about online safety, account protection,
+                    privacy, and digital security.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🛠️</div>
+                <h3>Technology Support</h3>
+                <p>
+                    Computer assistance, troubleshooting,
+                    device setup, and technology education.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h3>Computer Training</h3>
+                <p>
+                    Beginner-friendly learning about computers,
+                    programming, and technology.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>Networking</h3>
+                <p>
+                    Learn about internet connections,
+                    computer networks, Wi-Fi, and communications.
+                </p>
+            </div>
+
+        </div>
     </div>
-
-    <div class="card">
-      <h3>🌐 Website Development</h3>
-      <p>
-        Modern website design, website development,
-        mobile-friendly layouts, and online business websites.
-      </p>
-      <a href="#projects">Explore Web Projects →</a>
-    </div>
-
-    <div class="card">
-      <h3>🔐 Cybersecurity</h3>
-      <p>
-        Cybersecurity education, digital safety,
-        account protection, security awareness,
-        and helping people protect their technology.
-      </p>
-      <a href="#learning">Learn About Security →</a>
-    </div>
-
-    <div class="card">
-      <h3>🛠️ Tech Support</h3>
-      <p>
-        Technology troubleshooting, computer help,
-        device setup, software assistance,
-        and technology education.
-      </p>
-      <a href="#contact">Contact Us →</a>
-    </div>
-
-    <div class="card">
-      <h3>📚 Technology Training</h3>
-      <p>
-        Helping beginners learn computers, AI,
-        internet safety, programming, and
-        digital technology step by step.
-      </p>
-      <a href="#learning">Visit Learning Center →</a>
-    </div>
-
-    <div class="card">
-      <h3>🏢 Business Technology</h3>
-      <p>
-        Technology ideas, digital solutions,
-        business websites, productivity tools,
-        and ways businesses can use technology.
-      </p>
-      <a href="#projects">Discover Our Ideas →</a>
-    </div>
-
-    <div class="card">
-      <h3>📡 Networking</h3>
-      <p>
-        Learning about networks, internet connectivity,
-        wireless technology, network systems,
-        and connected devices.
-      </p>
-      <a href="#learning">Learn More →</a>
-    </div>
-
-    <div class="card">
-      <h3>🛒 Online Store Development</h3>
-      <p>
-        Online stores, product displays,
-        shopping experiences, and digital
-        business development.
-      </p>
-      <a href="#store">Explore Our Store →</a>
-    </div>
-
-  </div>
-
 </section>
 
 <!-- STORE -->
 
-<section class="about" id="store">
+<section id="store">
+    <div class="container">
 
-  <h2 class="section-title">Larcarlos Online Store 🛒</h2>
+        <h2 class="section-title">Larcarlos Online Store 🛒</h2>
 
-  <p class="section-description">
-    Our future online store is being developed to bring
-    products, technology, and shopping opportunities
-    together in one place.
-  </p>
+        <p class="section-intro">
+            Explore technology, accessories, products,
+            and future Larcarlos merchandise.
+        </p>
 
-  <p class="highlight">
-    Our store is currently under development.
-  </p>
+        <div class="cart-status">
+            🛒 Shopping Cart: <span id="cartCount">0</span> items
+        </div>
 
+        <div class="grid">
+
+            <div class="card store-card">
+                <div class="card-icon">💻</div>
+                <h3>Technology Accessories</h3>
+                <p>
+                    Computer accessories, phone accessories,
+                    and everyday technology products.
+                </p>
+                <div class="price">Coming Soon</div>
+                <button class="btn" onclick="addToCart('Technology Accessories')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="card store-card">
+                <div class="card-icon">👕</div>
+                <h3>Larcarlos Merchandise</h3>
+                <p>
+                    Future shirts, clothing, hats,
+                    and Larcarlos Tech World products.
+                </p>
+                <div class="price">Coming Soon</div>
+                <button class="btn" onclick="addToCart('Larcarlos Merchandise')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="card store-card">
+                <div class="card-icon">🤖</div>
+                <h3>AI Products</h3>
+                <p>
+                    Discover future AI devices,
+                    innovative technology, and smart products.
+                </p>
+                <div class="price">Coming Soon</div>
+                <button class="btn" onclick="addToCart('AI Products')">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <p class="section-intro" style="margin-top:30px;">
+            Our online store is under development.
+            Products and checkout will be added as the business grows.
+        </p>
+
+    </div>
 </section>
 
 <!-- PROJECTS -->
 
-<section class="projects" id="projects">
+<section id="projects" class="dark-section">
+    <div class="container">
 
-  <h2 class="section-title">Our Projects 🚀</h2>
+        <h2 class="section-title">Our Projects 🚀</h2>
 
-  <p class="section-description">
-    We are building new ideas and exploring the future
-    of technology. Our projects are part of our vision
-    to create innovative products and solutions.
-  </p>
+        <p class="section-intro">
+            Ideas today. Innovations tomorrow.
+            Building our future one project at a time.
+        </p>
 
-  <div class="cards">
+        <div class="grid">
 
-    <div class="card">
-      <h3>📱 LARC AI Phone</h3>
-      <p>
-        An intelligent smartphone concept designed
-        around AI, communication, security,
-        and innovation.
-      </p>
+            <div class="card project-card">
+                <div class="card-icon">📱</div>
+                <h3>LARC AI Phone</h3>
+                <p>
+                    A future AI-powered smartphone with a smart assistant,
+                    advanced security, smart features, and LARC AI technology.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">⌚</div>
+                <h3>LARC AI Watch</h3>
+                <p>
+                    A smart wearable featuring AI assistance,
+                    health and activity tools, communication,
+                    and futuristic holographic concepts.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">💻</div>
+                <h3>LARC AI Laptop</h3>
+                <p>
+                    A next-generation laptop concept with AI,
+                    holographic interaction, advanced computing,
+                    and productivity features.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">🔋</div>
+                <h3>LARC AI Charger</h3>
+                <p>
+                    A smart charging system concept designed
+                    for charging, locating, connectivity,
+                    and intelligent device interaction.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">🚗</div>
+                <h3>LARC AI Motors</h3>
+                <p>
+                    Future AI vehicles with smart assistants,
+                    vehicle diagnostics, navigation,
+                    safety technology, and intelligent systems.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">🚙</div>
+                <h3>LARC AI Jeep</h3>
+                <p>
+                    A future Jeep concept featuring AI,
+                    advanced technology, intelligent driving assistance,
+                    and a custom design.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">🏠</div>
+                <h3>LARC AI House</h3>
+                <p>
+                    A smart home concept featuring AI,
+                    automated rooms, intelligent doors,
+                    innovative transportation, and futuristic living.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+            <div class="card project-card">
+                <div class="card-icon">🌐</div>
+                <h3>LARC Universal AI</h3>
+                <p>
+                    A future AI platform designed to connect
+                    information, technology, people,
+                    and intelligent tools.
+                </p>
+                <a href="#contact" class="btn">Explore Project</a>
+            </div>
+
+        </div>
     </div>
-
-    <div class="card">
-      <h3>⌚ LARC AI Watch</h3>
-      <p>
-        A smart wearable concept featuring AI,
-        connected devices, communication,
-        and innovative technology.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>💻 LARC AI Laptop</h3>
-      <p>
-        An advanced AI laptop concept designed
-        for productivity, creativity, communication,
-        and future technology.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🚘 LARC AI Motors</h3>
-      <p>
-        Future AI vehicles featuring intelligent
-        assistants, smart technology,
-        and advanced safety concepts.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🏡 LARC AI House</h3>
-      <p>
-        A smart home concept featuring connected
-        technology, automation, intelligent
-        systems, and innovative living.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🌎 Universal AI</h3>
-      <p>
-        Our vision for bringing AI, knowledge,
-        communication, technology,
-        and people together.
-      </p>
-    </div>
-
-  </div>
-
 </section>
 
 <!-- LEARNING -->
 
-<section class="learning" id="learning">
+<section id="learning">
+    <div class="container">
 
-  <h2 class="section-title">Learning Center 📚</h2>
+        <h2 class="section-title">Larcarlos Learning Center 📚</h2>
 
-  <p class="section-description">
-    Learning technology should be available to everyone.
-    We want to help people understand technology
-    one step at a time.
-  </p>
+        <p class="section-intro">
+            Learn something new. Build your skills.
+            Prepare for tomorrow.
+        </p>
 
-  <div class="cards">
+        <div class="learning-list">
 
-    <div class="card">
-      <h3>💻 Computer Basics</h3>
-      <p>
-        Learn computer fundamentals,
-        software, hardware, and everyday technology.
-      </p>
+            <div class="learning-item">
+                <h3>💻 Computer Science</h3>
+                <p>
+                    Learn computers, programming, software,
+                    and the foundations of technology.
+                </p>
+            </div>
+
+            <div class="learning-item">
+                <h3>🤖 Artificial Intelligence</h3>
+                <p>
+                    Understand AI, machine learning,
+                    intelligent assistants, and automation.
+                </p>
+            </div>
+
+            <div class="learning-item">
+                <h3>🔐 Cybersecurity</h3>
+                <p>
+                    Learn how to protect information,
+                    accounts, devices, and networks.
+                </p>
+            </div>
+
+            <div class="learning-item">
+                <h3>🌐 Networking</h3>
+                <p>
+                    Learn how devices communicate
+                    through networks and the internet.
+                </p>
+            </div>
+
+            <div class="learning-item">
+                <h3>📱 Web Development</h3>
+                <p>
+                    Learn HTML, CSS, JavaScript,
+                    and how to build websites.
+                </p>
+            </div>
+
+            <div class="learning-item">
+                <h3>🎓 Digital Citizenship</h3>
+                <p>
+                    Learn responsible technology use,
+                    digital communication, and online safety.
+                </p>
+            </div>
+
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+            <a href="#contact" class="btn">
+                Start Learning
+            </a>
+        </div>
+
     </div>
-
-    <div class="card">
-      <h3>🤖 Artificial Intelligence</h3>
-      <p>
-        Learn what AI is, how it works,
-        and how people can use it.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🔐 Cybersecurity</h3>
-      <p>
-        Learn online safety, security basics,
-        privacy, and protecting your accounts.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🌐 Programming</h3>
-      <p>
-        Begin learning HTML, CSS, JavaScript,
-        and how to build websites.
-      </p>
-    </div>
-
-  </div>
-
 </section>
 
 <!-- CONTACT -->
 
-<section class="contact" id="contact">
+<section id="contact" class="dark-section">
+    <div class="container">
 
-  <h2 class="section-title">Contact Larcarlos Tech World</h2>
+        <h2 class="section-title">Contact Larcarlos Tech World</h2>
 
-  <p class="section-description">
-    Have an idea, question, or opportunity?
-    We want to connect with people who believe
-    in learning, technology, innovation,
-    and building a better tomorrow.
-  </p>
+        <p class="section-intro">
+            Have an idea, question, project,
+            or opportunity? Let's connect.
+        </p>
 
-  <p class="highlight">
-    Learned Today — Build Tomorrow.
-  </p>
+        <div class="contact-box">
 
-  <a href="#home" class="button">
-    Back to Top ↑
-  </a>
+            <h3 class="highlight">Let's Build Tomorrow Together.</h3>
 
+            <p>
+                We welcome ideas, opportunities,
+                collaborations, learning, and innovation.
+            </p>
+
+            <p>
+                Larcarlos Tech World is growing.
+                Stay connected as we continue building.
+            </p>
+
+            <a href="https://github.com/Lacarlos1"
+               target="_blank"
+               rel="noopener"
+               class="btn">
+                Visit Our GitHub
+            </a>
+
+            <a href="#projects" class="btn btn-outline">
+                View Our Projects
+            </a>
+
+        </div>
+    </div>
 </section>
 
 <!-- FOOTER -->
 
 <footer>
+    <div class="logo">Larcarlos Tech World 💻</div>
 
-  <p><strong>Larcarlos Tech World 🚀</strong></p>
+    <p>Learned Today — Build Tomorrow.</p>
 
-  <p>Learned Today — Build Tomorrow.</p>
+    <p>
+        A technology company built to help everyone.
+    </p>
 
-  <p>A technology company built to help everyone.</p>
+    <p>
+        © <span id="year"></span> Larcarlos Tech World.
+        All rights reserved.
+    </p>
 
-  <p>
-    © 2026 Larcarlos Tech World.
-    All rights reserved.
-  </p>
-
+    <p>Built with vision, knowledge, innovation, and determination.</p>
 </footer>
+
+<div id="message"></div>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
+
+menuToggle.addEventListener("click", function() {
+    navigation.classList.toggle("active");
+
+    if (navigation.classList.contains("active")) {
+        menuToggle.textContent = "✕";
+    } else {
+        menuToggle.textContent = "☰";
+    }
+});
+
+document.querySelectorAll("#navigation a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navigation.classList.remove("active");
+        menuToggle.textContent = "☰";
+    });
+});
+
+let cart = 0;
+
+function addToCart(product) {
+    cart++;
+    document.getElementById("cartCount").textContent = cart;
+
+    showMessage(product + " added to your cart!");
+
+}
+
+function showMessage(text) {
+    const message = document.getElementById("message");
+
+    message.textContent = text;
+    message.style.display = "block";
+
+    setTimeout(function() {
+        message.style.display = "none";
+    }, 2500);
+}
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
+
 
 
