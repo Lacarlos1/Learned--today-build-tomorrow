@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Larcarlos Tech World — Artificial Intelligence, technology, innovation, cybersecurity, learning and opportunity.">
+<title>LARC AI Human Technology | Larcarlos Tech World</title>
 
-<title>Larcarlos Tech World</title>
+<meta name="description" content="LARC AI Human Technology — designing intelligent artificial body parts and assistive technology to help people live with greater independence.">
 
 <style>
 * {
@@ -19,284 +19,287 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #070d1a;
+    background: #060b15;
     color: #ffffff;
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+:root {
+    --blue: #00aaff;
+    --dark: #060b15;
+    --card: #101a2d;
+    --lightblue: #8bdcff;
 }
 
 header {
-    background: #101d38;
-    border-bottom: 1px solid #18365d;
+    background: #080e1c;
+    padding: 20px;
+    border-bottom: 1px solid #12375b;
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
-.top {
-    text-align: center;
-    padding: 35px 15px;
-    background: #0b1429;
-}
-
-.top h1 {
-    color: #00aaff;
-    font-size: clamp(28px, 6vw, 45px);
-    margin-bottom: 10px;
-}
-
-.top p {
-    color: #cbd5e1;
-    font-size: 18px;
-}
-
 nav {
+    max-width: 1200px;
+    margin: auto;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    padding: 18px 10px;
-    background: #101d38;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--blue);
+    font-size: 23px;
+    font-weight: bold;
 }
 
 nav a {
-    padding: 8px 12px;
-    font-weight: bold;
-    border-radius: 8px;
-    transition: 0.3s;
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
 }
 
 nav a:hover {
-    color: #00aaff;
-    background: #1a2c4c;
-}
-
-.menu-button {
-    display: none;
-    background: #152747;
-    border: none;
-    color: white;
-    font-size: 25px;
-    padding: 12px;
-    cursor: pointer;
-    width: 100%;
+    color: var(--blue);
 }
 
 .hero {
+    min-height: 75vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 90px 20px;
-    background: linear-gradient(135deg, #071326, #102d58, #071326);
+    background:
+    radial-gradient(circle at center, #12345b 0%, #060b15 70%);
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 70px);
+    color: var(--blue);
+    margin-bottom: 20px;
 }
 
 .hero h2 {
-    font-size: clamp(35px, 7vw, 55px);
-    color: #00aaff;
-    margin-bottom: 25px;
-}
-
-.hero h3 {
-    font-size: clamp(23px, 5vw, 35px);
-    margin-bottom: 25px;
+    font-size: clamp(22px, 4vw, 35px);
+    margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 850px;
-    margin: auto;
-    color: #cbd5e1;
-    font-size: 20px;
+    max-width: 750px;
+    font-size: 18px;
+    color: #d1e5f7;
 }
 
 .button {
     display: inline-block;
-    margin: 20px 8px;
-    padding: 14px 25px;
-    background: #008cff;
-    color: white;
-    border-radius: 10px;
+    margin-top: 25px;
+    padding: 14px 28px;
+    border-radius: 8px;
+    background: var(--blue);
+    color: #000;
     font-weight: bold;
-    border: 2px solid #008cff;
-    transition: 0.3s;
+    text-decoration: none;
 }
 
 .button:hover {
-    background: transparent;
-    color: #00aaff;
-    transform: translateY(-3px);
+    background: white;
 }
 
 section {
     padding: 65px 20px;
-    scroll-margin-top: 140px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
 }
 
 .section-title {
-    color: #00aaff;
-    font-size: 35px;
     text-align: center;
-    margin-bottom: 25px;
+    color: var(--blue);
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
-.section-text {
-    max-width: 900px;
-    margin: auto;
+.section-intro {
     text-align: center;
-    color: #cbd5e1;
-    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #c4d6e8;
 }
 
-.cards {
+.grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 22px;
-    max-width: 1200px;
-    margin: 35px auto;
 }
 
 .card {
-    background: #101d38;
-    border: 1px solid #1b416c;
+    background: var(--card);
+    border: 1px solid #183b60;
     border-radius: 15px;
     padding: 25px;
     transition: 0.3s;
 }
 
 .card:hover {
-    border-color: #00aaff;
     transform: translateY(-5px);
-    box-shadow: 0 0 20px #008cff22;
+    border-color: var(--blue);
+    box-shadow: 0 0 20px #0077aa30;
 }
 
 .card h3 {
-    color: #00aaff;
-    margin-bottom: 12px;
+    color: var(--blue);
     font-size: 23px;
+    margin-bottom: 12px;
 }
 
 .card p {
-    color: #cbd5e1;
-}
-
-.card a {
-    color: #00aaff;
-    font-weight: bold;
-    display: inline-block;
-    margin-top: 15px;
-}
-
-.highlight {
-    background: #0c1930;
-    border-top: 1px solid #17375e;
-    border-bottom: 1px solid #17375e;
-}
-
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    max-width: 1000px;
-    margin: 30px auto;
-}
-
-.skill {
-    background: #142747;
-    border: 1px solid #008cff;
-    color: #ffffff;
-    padding: 12px 18px;
-    border-radius: 30px;
-}
-
-.goal-box {
-    max-width: 850px;
-    margin: 30px auto;
-    background: #101d38;
-    border-left: 5px solid #00aaff;
-    padding: 25px;
-    border-radius: 10px;
-}
-
-.goal-box p {
-    color: #cbd5e1;
+    color: #d0dceb;
     margin-bottom: 12px;
 }
 
-.contact-box {
-    max-width: 700px;
-    margin: auto;
-    text-align: center;
-    background: #101d38;
-    padding: 30px;
+.card ul {
+    padding-left: 20px;
+    color: #b8d5ed;
+}
+
+.card li {
+    margin-bottom: 7px;
+}
+
+.icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.mission {
+    background: #0a1323;
+}
+
+.mission-box {
+    border: 1px solid var(--blue);
     border-radius: 15px;
-    border: 1px solid #1b416c;
+    padding: 35px;
+    text-align: center;
+    background: #101c30;
+}
+
+.mission-box p {
+    max-width: 850px;
+    margin: 15px auto;
+    color: #d1e5f7;
+    font-size: 18px;
+}
+
+.feature {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.feature-text {
+    flex: 1 1 300px;
+}
+
+.feature-text h3 {
+    color: var(--blue);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.feature-text p {
+    color: #d0dceb;
+}
+
+.feature-box {
+    flex: 1 1 300px;
+    min-height: 220px;
+    background: linear-gradient(135deg, #10294a, #09111f);
+    border: 1px solid #1c527d;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.feature-box span {
+    font-size: 70px;
+}
+
+.steps {
+    counter-reset: step;
+}
+
+.step {
+    background: var(--card);
+    border-left: 4px solid var(--blue);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.step h3 {
+    color: var(--lightblue);
+    margin-bottom: 8px;
+}
+
+.contact {
+    background: #0a1323;
+    text-align: center;
 }
 
 footer {
     text-align: center;
-    padding: 30px 15px;
-    background: #050a14;
-    border-top: 1px solid #17375e;
-    color: #aab8cc;
+    background: #040811;
+    padding: 30px 20px;
+    color: #9bb6ce;
+    border-top: 1px solid #12375b;
 }
 
-footer span {
-    color: #00aaff;
+footer strong {
+    color: var(--blue);
 }
 
-#backToTop {
-    position: fixed;
-    bottom: 20px;
-    right: 18px;
-    background: #008cff;
-    color: white;
-    border: none;
-    padding: 13px 17px;
-    border-radius: 50%;
-    font-size: 20px;
-    cursor: pointer;
-    display: none;
-    z-index: 999;
+.small {
+    font-size: 13px;
+    color: #93a9bd;
+    margin-top: 15px;
 }
 
-@media (max-width: 650px) {
-
-    .menu-button {
-        display: block;
-    }
-
+@media (max-width: 600px) {
     nav {
-        display: none;
-        flex-direction: column;
-        text-align: center;
-    }
-
-    nav.open {
-        display: flex;
+        justify-content: center;
     }
 
     nav a {
-        display: block;
-        padding: 12px;
+        margin: 5px;
     }
 
     .hero {
-        padding: 65px 18px;
+        padding: 55px 15px;
     }
 
     section {
-        padding: 50px 16px;
-        scroll-margin-top: 80px;
+        padding: 45px 15px;
     }
 
     .section-title {
-        font-size: 30px;
+        font-size: 29px;
     }
 
-    .hero p {
-        font-size: 18px;
+    .card {
+        padding: 20px;
     }
 }
 </style>
@@ -305,385 +308,514 @@ footer span {
 <body>
 
 <header>
+<nav>
+    <div class="logo">LARC AI HUMAN TECHNOLOGY</div>
 
-    <div class="top">
-        <h1>LARCarlos TECH WORLD</h1>
-        <p>Learned Today — Build Tomorrow</p>
-        <p>A Technology Company Built to Help Everyone</p>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#technology">Technology</a>
+        <a href="#mission">Mission</a>
+        <a href="#future">Future</a>
+        <a href="#contact">Contact</a>
     </div>
-
-    <button class="menu-button" id="menuButton" onclick="toggleMenu()">
-        ☰ Menu
-    </button>
-
-    <nav id="navigation">
-        <a href="#home" onclick="closeMenu()">Home</a>
-        <a href="#about" onclick="closeMenu()">About</a>
-        <a href="#universal-ai" onclick="closeMenu()">Universal AI</a>
-        <a href="#projects" onclick="closeMenu()">Projects</a>
-        <a href="#skills" onclick="closeMenu()">Skills</a>
-        <a href="#goals" onclick="closeMenu()">Goals</a>
-        <a href="#contact" onclick="closeMenu()">Contact</a>
-    </nav>
-
+</nav>
 </header>
 
 <!-- HOME -->
 
 <section class="hero" id="home">
 
-    <h2>Welcome to Larcarlos Tech World</h2>
+<h1>LARC AI HUMAN TECHNOLOGY</h1>
 
-    <h3>The Future of Technology Starts Here</h3>
+<h2>Building Technology to Help Humanity</h2>
 
-    <p>
-        We are building a technology company focused on Artificial Intelligence,
-        innovation, cybersecurity, smart devices, education, business,
-        and helping people around the world.
-    </p>
+<p>
+A new division of Larcarlos Tech World dedicated to designing
+AI-assisted artificial body parts, robotics, mobility systems,
+and assistive technology to help people live more independently.
+</p>
 
-    <a href="#projects" class="button">Explore Our Projects</a>
-
-    <a href="#about" class="button">Learn About Us</a>
-
-</section>
-
-<!-- ABOUT -->
-
-<section id="about">
-
-    <h2 class="section-title">About Larcarlos Tech World</h2>
-
-    <p class="section-text">
-        Larcarlos Tech World is a technology company built around learning,
-        innovation, creativity, opportunity, and helping people.
-        We are developing ideas and projects that can help shape
-        tomorrow's technology.
-    </p>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>Our Mission</h3>
-            <p>
-                To create technology, opportunities, and solutions
-                that help people learn, grow, and succeed.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Our Vision</h3>
-            <p>
-                To build a technology company that reaches people
-                around the world and helps create a better future.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Our Motto</h3>
-            <p>
-                Learned Today — Build Tomorrow.
-                Every day is an opportunity to learn something new
-                and build something greater.
-            </p>
-        </div>
-
-    </div>
+<a href="#technology" class="button">
+Explore Our Technology
+</a>
 
 </section>
 
-<!-- UNIVERSAL AI -->
+<!-- TECHNOLOGY -->
 
-<section class="highlight" id="universal-ai">
+<section id="technology">
 
-    <h2 class="section-title">Larcarlos Universal AI</h2>
+<div class="container">
 
-    <p class="section-text">
-        Our vision for Universal AI is technology that brings together
-        artificial intelligence, information, innovation, security,
-        learning, and useful tools in one place.
-    </p>
+<h2 class="section-title">Our AI Human Technology</h2>
 
-    <div class="cards">
+<p class="section-intro">
+We are developing concepts for intelligent artificial body parts
+and assistive systems designed to support movement, independence,
+accessibility, and everyday life.
+</p>
 
-        <div class="card">
-            <h3>Artificial Intelligence</h3>
-            <p>
-                Building AI ideas to help people solve problems,
-                learn, create, and work smarter.
-            </p>
-        </div>
+<div class="grid">
 
-        <div class="card">
-            <h3>Universal Database</h3>
-            <p>
-                A vision for organizing information and connecting
-                useful knowledge with AI technology.
-            </p>
-        </div>
+<!-- AI HAND -->
 
-        <div class="card">
-            <h3>Cybersecurity</h3>
-            <p>
-                Developing ideas focused on digital security,
-                privacy, protection, and safer technology.
-            </p>
-        </div>
+<div class="card">
+<div class="icon">🦾</div>
 
-        <div class="card">
-            <h3>Global Network</h3>
-            <p>
-                Connecting people, ideas, technology,
-                learning, and opportunities.
-            </p>
-        </div>
+<h3>LARC AI Hand</h3>
 
-    </div>
+<p>
+An intelligent artificial hand concept designed to help users
+perform everyday tasks using advanced sensors and responsive controls.
+</p>
 
-    <div style="text-align:center;">
-        <a href="#projects" class="button">See Our AI Projects</a>
-    </div>
+<ul>
+<li>Individual finger movement</li>
+<li>Grip assistance</li>
+<li>Pressure sensors</li>
+<li>Object handling assistance</li>
+<li>Adjustable grip control</li>
+<li>Custom hand designs</li>
+</ul>
+</div>
 
+<!-- AI ARM -->
+
+<div class="card">
+<div class="icon">🤖</div>
+
+<h3>LARC AI Arm</h3>
+
+<p>
+An artificial arm concept designed to support movement,
+reach, and everyday activities.
+</p>
+
+<ul>
+<li>Movement sensors</li>
+<li>Assistive elbow movement</li>
+<li>Shoulder movement support</li>
+<li>AI-assisted control concepts</li>
+<li>Customizable movement settings</li>
+<li>Safety controls</li>
+</ul>
+</div>
+
+<!-- AI LEG -->
+
+<div class="card">
+<div class="icon">🦿</div>
+
+<h3>LARC AI Leg</h3>
+
+<p>
+An intelligent prosthetic leg concept designed to support
+walking, balance, and mobility.
+</p>
+
+<ul>
+<li>Balance assistance</li>
+<li>Walking movement support</li>
+<li>Adaptive movement concepts</li>
+<li>Stair assistance research</li>
+<li>Pressure sensors</li>
+<li>Personalized movement settings</li>
+</ul>
+</div>
+
+<!-- AI FOOT -->
+
+<div class="card">
+<div class="icon">🦶</div>
+
+<h3>LARC AI Foot</h3>
+
+<p>
+An artificial foot concept designed to work with an intelligent
+prosthetic leg system.
+</p>
+
+<ul>
+<li>Ground pressure sensing</li>
+<li>Balance support</li>
+<li>Shock absorption concepts</li>
+<li>Walking comfort research</li>
+<li>Terrain adaptation research</li>
+</ul>
+</div>
+
+<!-- AI EYE -->
+
+<div class="card">
+<div class="icon">👁️</div>
+
+<h3>LARC AI Vision</h3>
+
+<p>
+Assistive vision technology designed to help people understand
+their surroundings through cameras, AI, and audio feedback.
+</p>
+
+<ul>
+<li>Object recognition</li>
+<li>Obstacle awareness</li>
+<li>Voice descriptions</li>
+<li>Navigation assistance</li>
+<li>Text recognition concepts</li>
+<li>Environmental awareness</li>
+</ul>
+</div>
+
+<!-- AI EAR -->
+
+<div class="card">
+<div class="icon">👂</div>
+
+<h3>LARC AI Hearing</h3>
+
+<p>
+Smart hearing assistance technology designed to help users
+hear and understand sounds in their environment.
+</p>
+
+<ul>
+<li>Sound enhancement research</li>
+<li>Speech recognition</li>
+<li>Noise reduction concepts</li>
+<li>Voice identification settings</li>
+<li>Language translation</li>
+<li>Connected AI assistance</li>
+</ul>
+</div>
+
+<!-- AI BODY -->
+
+<div class="card">
+<div class="icon">🦾</div>
+
+<h3>LARC AI Body System</h3>
+
+<p>
+A wearable robotic system concept designed to support
+movement and physical activities.
+</p>
+
+<ul>
+<li>Arm movement assistance</li>
+<li>Leg movement assistance</li>
+<li>Wearable support structure</li>
+<li>Movement monitoring</li>
+<li>AI-assisted controls</li>
+<li>Rehabilitation research</li>
+</ul>
+</div>
+
+<!-- AI FINGERS -->
+
+<div class="card">
+<div class="icon">✋</div>
+
+<h3>LARC AI Fingers</h3>
+
+<p>
+Intelligent artificial fingers designed for precise,
+responsive movement and grip control.
+</p>
+
+<ul>
+<li>Individual finger controls</li>
+<li>Touch sensor research</li>
+<li>Pressure feedback concepts</li>
+<li>Finger positioning</li>
+<li>Customizable movements</li>
+<li>Hand coordination</li>
+</ul>
+</div>
+
+<!-- AI KNEE -->
+
+<div class="card">
+<div class="icon">⚙️</div>
+
+<h3>LARC AI Knee</h3>
+
+<p>
+An intelligent prosthetic knee concept designed to assist
+with walking and leg movement.
+</p>
+
+<ul>
+<li>Movement monitoring</li>
+<li>Bending assistance</li>
+<li>Stability research</li>
+<li>Walking support</li>
+<li>Safety systems</li>
+<li>Personalized adjustments</li>
+</ul>
+</div>
+
+<!-- AI SPINE -->
+
+<div class="card">
+<div class="icon">🧍</div>
+
+<h3>LARC AI Body Support</h3>
+
+<p>
+Future research into assistive systems designed to support
+posture, mobility, and physical accessibility.
+</p>
+
+<ul>
+<li>Posture monitoring</li>
+<li>Wearable support concepts</li>
+<li>Movement sensors</li>
+<li>Balance assistance research</li>
+<li>Comfortable wearable designs</li>
+<li>Physical rehabilitation research</li>
+</ul>
+</div>
+
+<!-- AI VOICE -->
+
+<div class="card">
+<div class="icon">🗣️</div>
+
+<h3>LARC AI Communication</h3>
+
+<p>
+Assistive technology designed to help people communicate
+and interact with their environment.
+</p>
+
+<ul>
+<li>Voice assistance</li>
+<li>Text-to-speech concepts</li>
+<li>Speech-to-text</li>
+<li>Communication assistance</li>
+<li>Language support</li>
+<li>AI communication tools</li>
+</ul>
+</div>
+
+<!-- AI MOBILITY -->
+
+<div class="card">
+<div class="icon">♿</div>
+
+<h3>LARC AI Mobility</h3>
+
+<p>
+Intelligent mobility technology concepts designed to improve
+accessibility and support independent movement.
+</p>
+
+<ul>
+<li>Smart mobility controls</li>
+<li>Navigation assistance</li>
+<li>Obstacle awareness</li>
+<li>Voice controls</li>
+<li>Safety monitoring</li>
+<li>Accessible design</li>
+</ul>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- PROJECTS -->
+<!-- MISSION -->
 
-<section id="projects">
+<section class="mission" id="mission">
 
-    <h2 class="section-title">Our Projects</h2>
+<div class="container">
 
-    <p class="section-text">
-        We are developing ideas for future technology,
-        smart devices, vehicles, software, and innovation.
-    </p>
+<div class="mission-box">
 
-    <div class="cards">
+<h2 class="section-title">Our Mission</h2>
 
-        <div class="card">
-            <h3>LARC AI Phone</h3>
-            <p>
-                A future smartphone concept designed around AI,
-                smart features, security, and innovation.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
+<p>
+Our mission is to use technology, artificial intelligence,
+innovation, and engineering to help people who need assistance
+with movement, communication, accessibility, and everyday living.
+</p>
 
-        <div class="card">
-            <h3>LARC AI Watch</h3>
-            <p>
-                A future smart watch concept with AI,
-                smart connectivity, health features,
-                and holographic technology.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
+<p>
+We believe technology should help people, open doors,
+create opportunities, and give people more independence.
+</p>
 
-        <div class="card">
-            <h3>LARC AI Laptop</h3>
-            <p>
-                A future AI laptop concept built for creativity,
-                computing, productivity, and advanced technology.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
+<p>
+<strong>
+Larcarlos Tech World — Technology Built to Help Humanity.
+</strong>
+</p>
 
-        <div class="card">
-            <h3>LARC AI Charger</h3>
-            <p>
-                A smart charging concept designed with
-                wireless technology and intelligent features.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
-
-        <div class="card">
-            <h3>LARC AI Motors</h3>
-            <p>
-                Future AI vehicles designed around smart technology,
-                safety, diagnostics, and innovation.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
-
-        <div class="card">
-            <h3>LARC AI House</h3>
-            <p>
-                A future smart home concept with AI,
-                connected rooms, intelligent systems,
-                and new ways to live.
-            </p>
-            <a href="#contact">Explore Our Vision →</a>
-        </div>
-
-        <div class="card">
-            <h3>Website Development</h3>
-            <p>
-                Building websites and digital experiences
-                for businesses, projects, and ideas.
-            </p>
-            <a href="#contact">Learn More →</a>
-        </div>
-
-        <div class="card">
-            <h3>Online Store</h3>
-            <p>
-                A future online store featuring products,
-                technology, and business opportunities.
-            </p>
-            <a href="#contact">Learn More →</a>
-        </div>
-
-    </div>
-
+</div>
+</div>
 </section>
 
-<!-- SKILLS -->
+<!-- HOW WE BUILD -->
 
-<section class="highlight" id="skills">
+<section id="future">
 
-    <h2 class="section-title">Technology & Skills</h2>
+<div class="container">
 
-    <p class="section-text">
-        We are learning, developing, and building our knowledge
-        in technology one step at a time.
-    </p>
+<h2 class="section-title">Building Our Future</h2>
 
-    <div class="skills-list">
+<p class="section-intro">
+Every idea starts with a vision. We will work toward developing
+these projects through research, engineering, design, and testing.
+</p>
 
-        <span class="skill">Artificial Intelligence</span>
-        <span class="skill">HTML</span>
-        <span class="skill">CSS</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">Web Development</span>
-        <span class="skill">Cybersecurity</span>
-        <span class="skill">Networking</span>
-        <span class="skill">Database Management</span>
-        <span class="skill">Digital Citizenship</span>
-        <span class="skill">Computer Technology</span>
-        <span class="skill">Innovation</span>
-        <span class="skill">Problem Solving</span>
+<div class="step">
+<h3>Step 1 — Design</h3>
+<p>
+Develop our own designs, drawings, concepts, and specifications
+for each AI body part.
+</p>
+</div>
 
-    </div>
+<div class="step">
+<h3>Step 2 — Research</h3>
+<p>
+Learn about robotics, artificial intelligence, sensors,
+materials, engineering, and accessibility needs.
+</p>
+</div>
 
+<div class="step">
+<h3>Step 3 — Prototype</h3>
+<p>
+Work toward creating prototype models with qualified engineers
+and specialists.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 4 — Software</h3>
+<p>
+Develop LARC AI software concepts for controls, sensors,
+communication, and assistive features.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 5 — Testing and Safety</h3>
+<p>
+Work with qualified professionals to test designs,
+evaluate safety, and improve technology.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 6 — Help People</h3>
+<p>
+Our long-term goal is to create accessible technology
+that can make a meaningful difference in people's lives.
+</p>
+</div>
+
+</div>
 </section>
 
-<!-- GOALS -->
+<!-- COMPANY -->
 
-<section id="goals">
+<section>
 
-    <h2 class="section-title">Our Goals</h2>
+<div class="container">
 
-    <div class="goal-box">
+<h2 class="section-title">Part of Larcarlos Tech World</h2>
 
-        <p>🚀 Build a technology company.</p>
+<p class="section-intro">
+LARC AI Human Technology is one of our future technology divisions.
+We are building a company focused on innovation, artificial intelligence,
+education, engineering, and helping people.
+</p>
 
-        <p>🤖 Develop artificial intelligence projects.</p>
+<div class="grid">
 
-        <p>💻 Create websites and digital products.</p>
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>
+Developing intelligent technology and AI assistance.
+</p>
+</div>
 
-        <p>🔐 Learn and develop cybersecurity knowledge.</p>
+<div class="card">
+<h3>Robotics</h3>
+<p>
+Designing robotic systems and assistive technology.
+</p>
+</div>
 
-        <p>📱 Develop smart device concepts.</p>
+<div class="card">
+<h3>Human Technology</h3>
+<p>
+Exploring artificial body parts and accessible technology.
+</p>
+</div>
 
-        <p>🚗 Build future AI vehicle concepts.</p>
+<div class="card">
+<h3>Innovation</h3>
+<p>
+Turning ideas into designs, projects, and future inventions.
+</p>
+</div>
 
-        <p>🏠 Develop smart home technology concepts.</p>
-
-        <p>🌎 Help people and create opportunities around the world.</p>
-
-        <p>📚 Continue learning and building every day.</p>
-
-    </div>
-
-    <div style="text-align:center;">
-        <a href="#projects" class="button">See What We're Building</a>
-    </div>
-
+</div>
+</div>
 </section>
 
 <!-- CONTACT -->
 
-<section class="highlight" id="contact">
+<section class="contact" id="contact">
 
-    <h2 class="section-title">Contact Larcarlos Tech World</h2>
+<div class="container">
 
-    <div class="contact-box">
+<h2 class="section-title">The Future Starts Here</h2>
 
-        <p>
-            Have an idea, question, project, or opportunity?
-            We believe the future is built through learning,
-            creativity, innovation, and working together.
-        </p>
+<p class="section-intro">
+We are building our ideas one project at a time.
+LARC AI Human Technology is part of the vision
+for Larcarlos Tech World.
+</p>
 
-        <p style="margin-top:20px;">
-            <strong>Learned Today — Build Tomorrow.</strong>
-        </p>
+<a href="https://lacarlos1.github.io/Learned--today-build-tomorrow/"
+class="button">
+Visit Larcarlos Tech World
+</a>
 
-        <a href="#home" class="button">Back to Home</a>
-
-        <a href="#projects" class="button">View Projects</a>
-
-    </div>
-
+</div>
 </section>
 
 <!-- FOOTER -->
 
 <footer>
 
-    <p>
-        © <span id="year"></span>
-        <span>Larcarlos Tech World</span>
-    </p>
+<p><strong>LARC AI HUMAN TECHNOLOGY</strong></p>
 
-    <p>Learned Today — Build Tomorrow</p>
+<p>Larcarlos Tech World</p>
 
-    <p>A Technology Company Built to Help Everyone</p>
+<p>Learned Today — Build Tomorrow</p>
+
+<p>Technology • Artificial Intelligence • Innovation • Humanity</p>
+
+<p class="small">
+These are conceptual designs and future development goals.
+Medical devices and prosthetics require qualified engineering,
+medical expertise, testing, and appropriate regulatory review.
+</p>
+
+<p class="small">
+&copy; 2026 Larcarlos Tech World. All rights reserved.
+</p>
 
 </footer>
 
-<button id="backToTop" onclick="goToTop()">↑</button>
-
-<script>
-
-// Mobile menu
-
-function toggleMenu() {
-    document.getElementById("navigation").classList.toggle("open");
-}
-
-function closeMenu() {
-    document.getElementById("navigation").classList.remove("open");
-}
-
-// Back to top button
-
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", function() {
-    if (window.scrollY > 400) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
-
-function goToTop() {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-}
-
-// Automatic copyright year
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-</script>
-
 </body>
 </html>
+
 
 
 
