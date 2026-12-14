@@ -2,201 +2,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Larcarlos Tech World provides affordable website design, technology services, and future AI and robotics innovation.">
-  <title>Larcarlos Tech World | Learned Today — Build Tomorrow</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Larcarlos Tech World</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #080d1a;
-      color: #ffffff;
-      line-height: 1.6;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1a;
+  color: white;
+  line-height: 1.7;
+}
 
-    header {
-      background: #101d38;
-      padding: 18px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-      border-bottom: 1px solid #18365c;
-    }
+header {
+  background: #101d38;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 
-    .logo {
-      color: #00aaff;
-      font-size: 23px;
-      font-weight: bold;
-    }
+.logo {
+  color: #00aaff;
+  font-size: 23px;
+  font-weight: bold;
+}
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
 
-    nav a:hover {
-      color: #00aaff;
-    }
+nav a:hover {
+  color: #00aaff;
+}
 
-    .hero {
-      text-align: center;
-      padding: 90px 20px;
-      background: linear-gradient(135deg, #101d38, #080d1a);
-    }
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, #101d38, #080d1a);
+}
 
-    .hero h1 {
-      font-size: clamp(34px, 6vw, 55px);
-      color: #00aaff;
-      margin-bottom: 15px;
-    }
+.hero h1 {
+  font-size: 42px;
+  color: #00aaff;
+  margin-bottom: 15px;
+}
 
-    .hero p {
-      max-width: 700px;
-      margin: 0 auto 25px;
-      color: #d4deef;
-      font-size: 18px;
-    }
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
 
-    .button {
-      display: inline-block;
-      background: #008ed6;
-      color: white;
-      padding: 13px 24px;
-      border-radius: 7px;
-      text-decoration: none;
-      font-weight: bold;
-      margin: 6px;
-      border: 1px solid #00aaff;
-    }
+.slogan {
+  color: #00aaff;
+  font-weight: bold;
+  margin-top: 20px;
+}
 
-    .button:hover {
-      background: #006eaa;
-    }
+.button {
+  display: inline-block;
+  background: #008bd1;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
 
-    section {
-      padding: 65px 7%;
-    }
+.button:hover {
+  background: #006ba5;
+}
 
-    .section-title {
-      text-align: center;
-      color: #00aaff;
-      font-size: 32px;
-      margin-bottom: 15px;
-    }
+section {
+  padding: 65px 7%;
+}
 
-    .section-intro {
-      text-align: center;
-      max-width: 750px;
-      margin: 0 auto 35px;
-      color: #c5d1e3;
-    }
+section h2 {
+  color: #00aaff;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+.section-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
 
-    .card {
-      background: #101d38;
-      border: 1px solid #1d3c64;
-      padding: 25px;
-      border-radius: 12px;
-    }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
 
-    .card h3 {
-      color: #00aaff;
-      margin-bottom: 12px;
-    }
+.card {
+  background: #101d38;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #1c3458;
+}
 
-    .card p {
-      color: #d0d9e8;
-    }
+.card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
 
-    .price {
-      font-size: 34px;
-      color: #00aaff;
-      font-weight: bold;
-      margin: 12px 0;
-    }
+.price {
+  color: #00d4ff;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
 
-    .highlight {
-      border: 2px solid #00aaff;
-    }
+form {
+  max-width: 650px;
+  margin: auto;
+  background: #101d38;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid #1c3458;
+}
 
-    .about {
-      background: #0c1426;
-    }
+form label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+}
 
-    .about-content {
-      max-width: 850px;
-      margin: auto;
-      text-align: center;
-      color: #d0d9e8;
-    }
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 5px;
+  border: 1px solid #345078;
+  background: #080d1a;
+  color: white;
+  font-size: 16px;
+}
 
-    .contact {
-      text-align: center;
-      background: #101d38;
-    }
+form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #aebbd0;
-      background: #060a13;
-      font-size: 14px;
-    }
+form button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
 
-    .small {
-      font-size: 13px;
-      color: #aebbd0;
-    }
+.notice {
+  color: #b9cbe0;
+  font-size: 13px;
+  margin-top: 15px;
+}
 
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-      }
+#form-message {
+  margin-top: 15px;
+  color: #00d4ff;
+}
 
-      nav {
-        justify-content: center;
-      }
+footer {
+  background: #101d38;
+  text-align: center;
+  padding: 30px 15px;
+  color: #b9cbe0;
+}
 
-      section {
-        padding: 50px 6%;
-      }
+footer a {
+  color: #00aaff;
+  text-decoration: none;
+}
 
-      .hero {
-        padding: 65px 18px;
-      }
-    }
-  </style>
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  section {
+    padding: 45px 6%;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo">LARCarlos Tech World</div>
+  <div class="logo">LARCARLOS TECH WORLD</div>
 
   <nav>
     <a href="#home">Home</a>
@@ -218,106 +244,91 @@
     intelligence, and develop ideas for tomorrow.
   </p>
 
-  <h2>Learned Today — Build Tomorrow.</h2>
-
-  <br>
+  <p class="slogan">
+    Learned Today — Build Tomorrow.
+  </p>
 
   <a class="button" href="#services">Explore Our Services</a>
   <a class="button" href="#projects">Explore Our Projects</a>
 </section>
 
-<section id="about" class="about">
-  <h2 class="section-title">About Our Company</h2>
+<section id="about">
+  <h2>About Our Company</h2>
 
-  <div class="about-content">
-    <p>
-      Larcarlos Tech World is an emerging technology
-      company focused on helping individuals and
-      businesses through technology.
-    </p>
+  <p class="section-intro">
+    Larcarlos Tech World is an emerging technology
+    company focused on helping individuals and
+    businesses through technology.
 
-    <br>
+    Our vision includes website development,
+    technology support, artificial intelligence,
+    robotics, cybersecurity, and advanced human
+    technology.
 
-    <p>
-      Our vision includes website development,
-      technology support, artificial intelligence,
-      robotics, cybersecurity, and advanced human
-      technology.
-    </p>
-
-    <br>
-
-    <p>
-      We believe in learning, building, improving,
-      and creating opportunities that can help people
-      around the world.
-    </p>
-  </div>
+    We believe in learning, building, improving,
+    and creating opportunities that can help
+    people around the world.
+  </p>
 </section>
 
 <section id="services">
-  <h2 class="section-title">Our Services</h2>
+  <h2>Our Services</h2>
 
   <p class="section-intro">
-    We are starting with practical technology services
-    and growing our capabilities one step at a time.
+    We are starting with practical technology
+    services and growing our capabilities
+    one step at a time.
   </p>
 
   <div class="cards">
 
-    <div class="card highlight">
+    <div class="card">
       <h3>Website Design</h3>
-
       <p>
-        Simple, professional websites for small
-        businesses and individuals.
+        Simple, professional websites for
+        small businesses and individuals.
       </p>
-
       <div class="price">$100</div>
-
-      <p class="small">
+      <p>
         Introductory target price for a basic
-        one-page website. Final price depends on
-        the project requirements.
+        one-page website. Final price depends
+        on project requirements.
       </p>
-
-      <br>
-
       <a class="button" href="#contact">Request a Website</a>
     </div>
 
     <div class="card">
       <h3>Technology Support</h3>
-
       <p>
         Help with basic computer questions,
         technology setup, and digital tools.
       </p>
+      <a class="button" href="#contact">Request Information</a>
     </div>
 
     <div class="card">
       <h3>AI Services</h3>
-
       <p>
         Explore practical AI tools and ways
         businesses can use artificial intelligence.
       </p>
+      <a class="button" href="#contact">Request Information</a>
     </div>
 
     <div class="card">
       <h3>Cybersecurity Education</h3>
-
       <p>
         Learn about online safety, secure accounts,
         and protecting digital information.
       </p>
+      <a class="button" href="#contact">Request Information</a>
     </div>
 
   </div>
 </section>
 
-<section id="projects" class="about">
-  <h2 class="section-title">Our Future Projects</h2>
+<section id="projects">
+  <h2>Our Future Projects</h2>
 
   <p class="section-intro">
     These are development goals and concepts.
@@ -337,8 +348,8 @@
     <div class="card">
       <h3>LARC AI Human Technology</h3>
       <p>
-        Research into artificial hands, prosthetics,
-        and assistive technology.
+        Research into artificial hands,
+        prosthetics, and assistive technology.
       </p>
     </div>
 
@@ -377,44 +388,126 @@
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <h2 class="section-title">Contact Larcarlos Tech World</h2>
+<section id="contact">
+  <h2>Request a Service</h2>
 
   <p class="section-intro">
     Interested in a website or technology service?
-    Contact us to discuss your project.
+    Complete the form below and tell us about
+    your project.
   </p>
 
-    <p>
-  Email:
-  <a href="mailto:lacarlosmoss9@gmail.com" style="color:#00aaff;">
-    lacarlosmoss9@gmail.com
-  </a>
-</p>
+  <form id="request-form">
 
-  <br>
+    <label for="customer-name">Your Name</label>
+    <input
+      type="text"
+      id="customer-name"
+      name="name"
+      placeholder="Enter your name"
+      required
+    >
 
-  <p class="small">
-    Our contact information will be updated
-    as our business grows.
+    <label for="customer-email">Your Email Address</label>
+    <input
+      type="email"
+      id="customer-email"
+      name="email"
+      placeholder="Enter your email"
+      required
+    >
+
+    <label for="service">What Service Do You Need?</label>
+    <select id="service" name="service" required>
+      <option value="">Choose a service</option>
+      <option>Website Design</option>
+      <option>Technology Support</option>
+      <option>AI Services</option>
+      <option>Cybersecurity Education</option>
+      <option>Other Project</option>
+    </select>
+
+    <label for="project-details">Tell Us About Your Project</label>
+    <textarea
+      id="project-details"
+      name="details"
+      placeholder="Describe what you need help with..."
+      required
+    ></textarea>
+
+    <button class="button" type="submit">
+      Send Service Request
+    </button>
+
+    <p class="notice">
+      When you submit, your email application will
+      open with your request ready to send.
+    </p>
+
+    <p id="form-message" role="status"></p>
+
+  </form>
+
+  <p class="section-intro" style="margin-top:30px;">
+    You can also contact us directly:
+
+    <br><br>
+
+    Email:
+    <a
+      href="mailto:lacarlosmoss9@gmail.com"
+      style="color:#00aaff;"
+    >
+      lacarlosmoss9@gmail.com
+    </a>
   </p>
 </section>
 
 </main>
 
 <footer>
-  <p>© <span id="year"></span> Larcarlos Tech World</p>
+  <p>Larcarlos Tech World</p>
   <p>Learned Today — Build Tomorrow.</p>
   <p>Building technology to help people.</p>
+  <p>
+    Contact:
+    <a href="mailto:lacarlosmoss9@gmail.com">
+      lacarlosmoss9@gmail.com
+    </a>
+  </p>
+  <p>&copy; 2026 Larcarlos Tech World. All rights reserved.</p>
 </footer>
 
 <script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
+document.getElementById("request-form").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("customer-name").value.trim();
+  const email = document.getElementById("customer-email").value.trim();
+  const service = document.getElementById("service").value;
+  const details = document.getElementById("project-details").value.trim();
+
+  const subject = encodeURIComponent("New Larcarlos Tech World Service Request");
+
+  const body = encodeURIComponent(
+    "New customer request for Larcarlos Tech World\n\n" +
+    "Customer Name: " + name + "\n" +
+    "Customer Email: " + email + "\n" +
+    "Requested Service: " + service + "\n\n" +
+    "Project Details:\n" + details
+  );
+
+  document.getElementById("form-message").textContent =
+    "Your email application is opening. Please review and send your request.";
+
+  window.location.href =
+    "mailto:lacarlosmoss9@gmail.com?subject=" + subject + "&body=" + body;
+});
 </script>
 
 </body>
 </html>
+
 
 
 
