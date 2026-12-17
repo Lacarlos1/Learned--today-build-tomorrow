@@ -5,154 +5,184 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d1a">
-<meta name="description" content="Larcarlos Tech World — LARC AI: The Complete Human Technology Project. Building technology to help people around the world.">
-<title>Larcarlos Tech World | LARC AI</title>
+<meta name="description" content="Larcarlos Tech World — LARC AI Global Peace and Protection. Technology built to protect human life and improve the world.">
+<title>Larcarlos Tech World | LARC AI Worldwide</title>
 
 <style>
 :root {
   --bg:#080d1a;
-  --panel:#101d38;
-  --blue:#00aaff;
-  --light:#dceeff;
-  --muted:#a9bad0;
+  --panel:#101d32;
+  --blue:#009dff;
+  --light:#55c5ff;
   --white:#ffffff;
-  --line:#233957;
+  --muted:#b5c6dc;
+  --green:#35d39a;
 }
-* { box-sizing:border-box; scroll-behavior:smooth; }
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
 body {
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
   background:var(--bg);
   color:var(--white);
+  font-family:Arial,sans-serif;
   line-height:1.7;
 }
+a {color:inherit;text-decoration:none}
 header {
-  background:rgba(8,13,26,.96);
-  border-bottom:1px solid var(--line);
-  padding:16px 6%;
+  background:#080d1a;
+  border-bottom:1px solid #19324f;
   position:sticky;
   top:0;
   z-index:10;
 }
 nav {
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
   display:flex;
-  align-items:center;
   justify-content:space-between;
+  align-items:center;
   flex-wrap:wrap;
-  gap:14px;
+  gap:15px;
 }
-.logo { font-size:21px; font-weight:bold; color:var(--blue); }
+.logo {
+  color:var(--light);
+  font-size:21px;
+  font-weight:bold;
+}
 nav a {
-  color:var(--light);
-  text-decoration:none;
-  margin:0 8px;
-  font-size:14px;
-}
-nav a:hover { color:var(--blue); }
-.hero {
-  padding:90px 7%;
-  text-align:center;
-  background:radial-gradient(ellipse at top,#16345a 0%,#080d1a 65%);
-}
-.hero h1 {
-  font-size:clamp(34px,7vw,66px);
-  line-height:1.15;
-  margin:12px 0;
-}
-.blue { color:var(--blue); }
-.hero p {
-  max-width:850px;
-  margin:20px auto;
-  color:var(--light);
-  font-size:18px;
-}
-.tag {
-  display:inline-block;
-  color:var(--blue);
-  border:1px solid var(--blue);
-  border-radius:30px;
-  padding:7px 15px;
+  color:#d7eaff;
+  margin:5px 8px;
   font-size:13px;
 }
-.button {
+nav a:hover {color:var(--light)}
+.hero {
+  min-height:590px;
+  padding:100px 20px;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  background:
+  radial-gradient(ellipse at center,#103c68 0%,#080d1a 70%);
+}
+.container {max-width:1150px;margin:auto}
+.hero h1 {
+  font-size:clamp(38px,7vw,76px);
+  line-height:1.12;
+  margin-bottom:20px;
+}
+.blue {color:var(--light)}
+.hero p {
+  color:var(--muted);
+  font-size:19px;
+  max-width:780px;
+  margin:20px auto;
+}
+.btn {
   display:inline-block;
   background:var(--blue);
-  color:#00101d;
-  font-weight:bold;
-  text-decoration:none;
-  padding:13px 22px;
+  color:white;
+  padding:13px 23px;
   border-radius:7px;
-  margin:8px;
+  margin:10px 5px;
+  font-weight:bold;
 }
-.button.secondary {
-  background:transparent;
-  color:var(--blue);
-  border:1px solid var(--blue);
-}
-section { padding:65px 7%; }
+.btn:hover {background:#0078ca}
+section {padding:75px 20px}
 .section-title {
-  font-size:32px;
   text-align:center;
-  margin:0 0 12px;
+  font-size:34px;
+  margin-bottom:15px;
 }
-.intro {
-  max-width:850px;
-  margin:0 auto 35px;
-  text-align:center;
+.section-intro {
   color:var(--muted);
+  text-align:center;
+  max-width:780px;
+  margin:0 auto 35px;
 }
 .grid {
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(235px,1fr));
   gap:20px;
 }
 .card {
   background:var(--panel);
-  border:1px solid var(--line);
+  border:1px solid #1d3b5d;
+  padding:25px;
   border-radius:13px;
-  padding:23px;
 }
-.card h3 { color:var(--blue); margin-top:0; }
-.card p,.card li { color:var(--light); }
-.card ul { padding-left:20px; }
-.number {
-  color:var(--blue);
-  font-size:14px;
-  font-weight:bold;
-}
-.highlight {
-  background:linear-gradient(135deg,#102b4a,#101d38);
-  border:1px solid var(--blue);
-  border-radius:15px;
-  padding:30px;
-  max-width:950px;
-  margin:auto;
-}
-.center { text-align:center; }
-.quote {
-  font-size:22px;
+.card h3 {
   color:var(--light);
-  font-style:italic;
+  margin-bottom:12px;
 }
-.timeline {
-  max-width:850px;
+.card p {color:var(--muted)}
+.icon {font-size:35px;margin-bottom:12px}
+.dark-section {background:#0b1424}
+.highlight {
+  border:1px solid var(--blue);
+  background:linear-gradient(120deg,#102b48,#101d32);
+  padding:35px;
+  border-radius:15px;
+  margin-top:25px;
+}
+.steps {
+  counter-reset:step;
+}
+.steps .card:before {
+  counter-increment:step;
+  content:"STEP " counter(step);
+  color:var(--green);
+  font-weight:bold;
+  display:block;
+  margin-bottom:12px;
+}
+ul {padding-left:20px;color:var(--muted)}
+li {margin:8px 0}
+form {
+  max-width:650px;
   margin:auto;
+  background:var(--panel);
+  border:1px solid #244665;
+  padding:25px;
+  border-radius:12px;
 }
-.step {
-  border-left:3px solid var(--blue);
-  padding:4px 0 22px 22px;
-  margin-left:10px;
+input,textarea,select {
+  width:100%;
+  padding:14px;
+  margin:8px 0 17px;
+  background:#080d1a;
+  color:white;
+  border:1px solid #31516f;
+  border-radius:6px;
+  font:inherit;
 }
-.step h3 { color:var(--blue); margin:0; }
-.small { font-size:13px; color:var(--muted); }
+label {color:#d9eaff}
+button {
+  border:0;
+  cursor:pointer;
+  font-size:16px;
+}
+.notice {
+  border-left:4px solid var(--green);
+  padding:18px;
+  background:#102b2a;
+  color:#d7f8ed;
+  margin:20px 0;
+  border-radius:5px;
+}
 footer {
-  border-top:1px solid var(--line);
+  padding:40px 20px;
   text-align:center;
-  padding:35px 7%;
+  background:#050914;
   color:var(--muted);
 }
-footer strong { color:var(--blue); }
-a { overflow-wrap:anywhere; }
+footer a {color:var(--light)}
+.small {font-size:13px;color:var(--muted)}
+@media(max-width:650px) {
+  nav {justify-content:center}
+  nav div:last-child {text-align:center}
+  .hero {padding:75px 18px}
+  section {padding:55px 17px}
+}
 </style>
 </head>
 
@@ -164,9 +194,9 @@ a { overflow-wrap:anywhere; }
   <div>
     <a href="#home">Home</a>
     <a href="#mission">Mission</a>
+    <a href="#protection">Protection</a>
     <a href="#divisions">Divisions</a>
-    <a href="#products">Products</a>
-    <a href="#roadmap">Master Plan</a>
+    <a href="#future">Future</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -175,476 +205,383 @@ a { overflow-wrap:anywhere; }
 <main>
 
 <section class="hero" id="home">
-  <span class="tag">THE COMPLETE HUMAN TECHNOLOGY PROJECT</span>
-  <h1>LARC AI<br><span class="blue">The Future of Human Technology</span></h1>
+<div class="container">
+  <p class="blue">WELCOME TO THE FUTURE OF HUMAN TECHNOLOGY</p>
+  <h1>LARC AI<br><span class="blue">A Better World Together</span></h1>
   <p>
-    One vision. Eight divisions. Many possibilities.
-    Building intelligent, affordable and responsible technology
-    to help people around the world.
+    Building intelligent technology to protect human life,
+    support communities, improve healthcare, and help people
+    around the world.
   </p>
-  <p><strong>Larcarlos Tech World</strong><br>
-  Founder: Larcarlos Moss</p>
-  <a class="button" href="#divisions">Explore Our Vision</a>
-  <a class="button secondary" href="#contact">Contact Us</a>
-  <p class="quote">"Learned Today — Build Tomorrow."</p>
+  <a class="btn" href="#mission">Discover Our Mission</a>
+  <a class="btn" href="#divisions">Explore LARC AI</a>
+  <p class="small">Learned Today — Build Tomorrow.</p>
+</div>
 </section>
 
 <section id="mission">
-  <h2 class="section-title">Our Mission and Purpose</h2>
-  <p class="intro">
-    Our purpose is to develop technology that improves lives,
-    creates opportunities, supports independence, protects people
-    and makes useful innovation more affordable.
+<div class="container">
+  <h2 class="section-title">Our Worldwide Mission</h2>
+  <p class="section-intro">
+    Larcarlos Tech World is building a technology company
+    focused on helping humanity through artificial intelligence,
+    robotics, communication, education, and human-centered innovation.
   </p>
-  <div class="highlight center">
-    <h2 class="blue">Helping Everyone</h2>
+
+  <div class="highlight">
+    <h2 class="blue">One World. One Mission.</h2>
     <p>
-      We want technology to serve humanity, not leave people behind.
-      We want to help families, individuals, workers, students,
-      people with disabilities, communities and future generations.
+      Our mission is to use technology responsibly to help prevent
+      violence, protect civilians, respond to emergencies, improve
+      everyday life, and make helpful technology more accessible.
     </p>
+    <br>
     <p>
-      Our faith reminds us to seek wisdom, serve others, work honestly
-      and ask God Almighty to lead, guide and direct our steps.
+      We believe technology should serve people, respect human
+      rights, and help create a safer future for everyone.
     </p>
-    <p><strong>We build with purpose. We put people first.</strong></p>
   </div>
+</div>
+</section>
+
+<section class="dark-section" id="protection">
+<div class="container">
+  <h2 class="section-title">LARC AI Global Peace & Protection</h2>
+  <p class="section-intro">
+    A proposed worldwide network of responsible AI tools
+    supporting authorized emergency professionals and communities.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>Global Peace Network</h3>
+      <p>
+        Support communication, cooperation, conflict prevention,
+        and peaceful solutions between communities and nations.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>Threat Prevention</h3>
+      <p>
+        Help authorized professionals assess verified reports
+        of threats and coordinate appropriate human-led responses.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚨</div>
+      <h3>Emergency Alerts</h3>
+      <p>
+        Support timely public safety warnings and verified
+        emergency information for communities.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏥</div>
+      <h3>Emergency Response</h3>
+      <p>
+        Help connect rescue teams, hospitals, emergency
+        supplies, and humanitarian organizations.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛰️</div>
+      <h3>Satellite Monitoring</h3>
+      <p>
+        Explore responsible satellite data for natural disasters,
+        weather emergencies, and humanitarian needs.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Civilian Protection</h3>
+      <p>
+        Help communities access safety information, shelters,
+        emergency resources, and trusted assistance.
+      </p>
+    </div>
+  </div>
+</div>
 </section>
 
 <section id="divisions">
-<h2 class="section-title">The Eight LARC AI Divisions</h2>
-<p class="intro">
-  These eight divisions form one connected master project.
-  Each division has its own responsibilities and development plan.
-</p>
+<div class="container">
+  <h2 class="section-title">The Eight LARC AI Divisions</h2>
+  <p class="section-intro">
+    Eight connected areas of innovation under one worldwide
+    technology vision.
+  </p>
 
-<div class="grid">
+  <div class="grid">
 
-<div class="card">
-<span class="number">DIVISION 01</span>
-<h3>LARC AI Technology</h3>
-<p>Intelligent everyday technology and digital services.</p>
-<ul>
-<li>LARC AI smartphones</li>
-<li>LARC AI watches</li>
-<li>LARC AI laptops and computers</li>
-<li>LARC operating system</li>
-<li>AI assistants and voice control</li>
-<li>AI radio and communications</li>
-<li>Cloud services and software</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3>1. Global Peace & Protection</h3>
+      <p>
+        Emergency information, civilian protection, peace
+        cooperation, and responsible threat prevention.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 02</span>
-<h3>LARC AI Mobility</h3>
-<p>Safer and smarter ways for people to move.</p>
-<ul>
-<li>AI motorcycles</li>
-<li>AI go-karts</li>
-<li>AI four-wheelers and ATVs</li>
-<li>Electric and hybrid vehicles</li>
-<li>AI-assisted transportation</li>
-<li>Mobility technology</li>
-<li>AI wheelchair development partnership</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🦾</div>
+      <h3>2. Human Technology</h3>
+      <p>
+        AI hands, artificial limbs, smart prosthetics,
+        assistive devices, and improved independence.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 03</span>
-<h3>LARC AI Footwear</h3>
-<p>Comfortable footwear with intelligent features.</p>
-<ul>
-<li>Everyday shoes</li>
-<li>Sports shoes</li>
-<li>Work boots</li>
-<li>Safety boots</li>
-<li>Smart movement sensors</li>
-<li>Temperature and pressure monitoring</li>
-<li>Optional fall alerts</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>3. AI Robotics</h3>
+      <p>
+        Helpful robots, household assistance, industrial
+        automation, and rescue support.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 04</span>
-<h3>LARC AI Robotics</h3>
-<p>Robotics designed to assist people and businesses.</p>
-<ul>
-<li>Personal assistant robots</li>
-<li>Home robots</li>
-<li>Cleaning robots</li>
-<li>Industrial robots</li>
-<li>Warehouse robots</li>
-<li>AI drones</li>
-<li>Inspection and rescue-support drones</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🔐</div>
+      <h3>4. Cybersecurity</h3>
+      <p>
+        Digital safety education, privacy protection,
+        secure systems, and cyber threat defense.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 05</span>
-<h3>LARC AI Human Technology</h3>
-<p>Technology that supports human independence and quality of life.</p>
-<ul>
-<li>LARC AI artificial hand</li>
-<li>Artificial arms and legs</li>
-<li>AI-assisted wheelchairs</li>
-<li>Hearing assistance</li>
-<li>Vision assistance</li>
-<li>Smart exoskeleton research</li>
-<li>Human-machine interfaces</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🛰️</div>
+      <h3>5. Satellites & Communications</h3>
+      <p>
+        Satellite research, global connectivity,
+        disaster monitoring, and communications.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 06</span>
-<h3>LARC AI Living</h3>
-<p>Smarter homes, energy and everyday living.</p>
-<ul>
-<li>Smart homes</li>
-<li>Home security integration</li>
-<li>Smart lighting</li>
-<li>Energy management</li>
-<li>Home automation</li>
-<li>AI food stores</li>
-<li>Smart grocery inventory and ordering</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">📻</div>
+      <h3>6. Emergency Radio Network</h3>
+      <p>
+        Reliable emergency communication concepts
+        for communities during power and network outages.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 07</span>
-<h3>LARC AI Security</h3>
-<p>Protecting people, information and connected technology.</p>
-<ul>
-<li>Cybersecurity education</li>
-<li>Privacy protection</li>
-<li>Identity protection</li>
-<li>Threat detection</li>
-<li>Secure communications</li>
-<li>Connected-device protection</li>
-<li>Responsible security research</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">🥫</div>
+      <h3>7. Food & Essential Supplies</h3>
+      <p>
+        Affordable food stores, supply coordination,
+        community support, and access to necessities.
+      </p>
+    </div>
 
-<div class="card">
-<span class="number">DIVISION 08</span>
-<h3>LARC AI Research and Development</h3>
-<p>Researching what is possible and developing it responsibly.</p>
-<ul>
-<li>AI research</li>
-<li>Advanced materials</li>
-<li>Battery technology</li>
-<li>Sensor systems</li>
-<li>AI satellites</li>
-<li>Satellite communications research</li>
-<li>Space and Earth observation technology</li>
-</ul>
-</div>
+    <div class="card">
+      <div class="icon">♿</div>
+      <h3>8. Community & Advanced Mobility</h3>
+      <p>
+        AI wheelchairs, accessible transportation,
+        educational technology, and community innovation.
+      </p>
+    </div>
 
+  </div>
 </div>
 </section>
 
-<section id="core">
-<h2 class="section-title">LARC AI CORE</h2>
-<p class="intro">
-  The shared intelligence and software foundation for the LARC AI family.
-</p>
-<div class="grid">
-  <div class="card"><h3>LARC Intelligence</h3><p>AI assistance, learning and decision support.</p></div>
-  <div class="card"><h3>LARC Connect</h3><p>Communication between authorized LARC devices.</p></div>
-  <div class="card"><h3>LARC Security</h3><p>Privacy, protection and secure access.</p></div>
-  <div class="card"><h3>LARC Control</h3><p>Authorized control of compatible devices.</p></div>
-  <div class="card"><h3>LARC Learning</h3><p>Education and accessible learning tools.</p></div>
-  <div class="card"><h3>LARC Cloud</h3><p>Cloud storage and connected services.</p></div>
-  <div class="card"><h3>LARC Voice</h3><p>Voice assistant concept: "Hey LARC."</p></div>
-  <div class="card"><h3>LARC Developer</h3><p>Tools for developers and future applications.</p></div>
-</div>
-<p class="intro">
-  LARC AI CORE is a shared software platform, not one computer
-  that automatically controls every machine. Each vehicle, robot,
-  aircraft and assistive device must have its own independent
-  safety controls and emergency systems.
-</p>
-</section>
+<section class="dark-section" id="future">
+<div class="container">
+  <h2 class="section-title">Our Future Technology</h2>
+  <p class="section-intro">
+    We will research, design, test, and develop these projects
+    one step at a time.
+  </p>
 
-<section id="products">
-<h2 class="section-title">Our Master Product Collection</h2>
-<p class="intro">
-  These are planned product families and concepts. Specifications,
-  designs and prototypes will be developed and tested step by step.
-</p>
-
-<div class="grid">
-
-<div class="card">
-<h3>LARC AI Phone</h3>
-<ul>
-<li>7-inch AMOLED concept display</li>
-<li>Blue and black design</li>
-<li>7000mAh battery concept</li>
-<li>"Hey LARC" voice assistant</li>
-<li>LARC OS research</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Watch</h3>
-<ul>
-<li>2.2-inch display concept</li>
-<li>600 × 600 resolution concept</li>
-<li>120Hz display target</li>
-<li>Health and activity features subject to validation</li>
-<li>Rechargeable battery concept</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Laptop</h3>
-<ul>
-<li>Large-screen computer concept</li>
-<li>AI productivity assistant</li>
-<li>Advanced graphics research</li>
-<li>Secure LARC software</li>
-<li>Future display research</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Hand</h3>
-<ul>
-<li>Realistic finger design</li>
-<li>Soft silicone skin concept</li>
-<li>Muscle-signal control research</li>
-<li>Voice control option</li>
-<li>Touch and pressure sensors</li>
-<li>Rechargeable battery</li>
-<li>Future sensory-feedback research</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Wheelchair</h3>
-<ul>
-<li>AI-assisted navigation</li>
-<li>Voice and joystick control</li>
-<li>Obstacle detection</li>
-<li>Anti-tip protection</li>
-<li>Comfortable adjustable seating</li>
-<li>Emergency alerts</li>
-<li>Independent manual backup</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Four-Wheeler</h3>
-<ul>
-<li>Electric and hybrid concepts</li>
-<li>Wide tires and large wheels</li>
-<li>Terrain monitoring</li>
-<li>Stability assistance</li>
-<li>Emergency braking research</li>
-<li>Rollover protection</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Motorcycle and Go-Kart</h3>
-<ul>
-<li>Open and enclosed designs</li>
-<li>Electric and hybrid versions</li>
-<li>Large wheels and wide tires</li>
-<li>Protective cockpit concepts</li>
-<li>Independent braking systems</li>
-<li>Emergency controls</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Drones</h3>
-<ul>
-<li>Photography and inspection</li>
-<li>Agriculture support</li>
-<li>Search-and-rescue support</li>
-<li>Delivery research</li>
-<li>Obstacle detection</li>
-<li>Return-to-home systems</li>
-<li>Human emergency override</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Satellites</h3>
-<ul>
-<li>Communications research</li>
-<li>Weather monitoring</li>
-<li>Earth observation</li>
-<li>Emergency communications</li>
-<li>Satellite internet research</li>
-<li>Space data processing</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Radio</h3>
-<ul>
-<li>Voice-controlled radio concept</li>
-<li>Emergency communication</li>
-<li>Weather alerts</li>
-<li>Digital broadcasting research</li>
-<li>AI-assisted radio stations</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Food Stores</h3>
-<ul>
-<li>AI inventory management</li>
-<li>Smart checkout research</li>
-<li>Expiration-date tracking</li>
-<li>Low-stock alerts</li>
-<li>Supplier management</li>
-<li>Online ordering and delivery</li>
-<li>Food safety and waste reduction</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>LARC AI Smart Living</h3>
-<ul>
-<li>Smart home systems</li>
-<li>Lighting and energy controls</li>
-<li>Home automation</li>
-<li>Compatible device connections</li>
-<li>Security and emergency alerts</li>
-</ul>
-</div>
-
+  <div class="grid">
+    <div class="card">
+      <h3>AI Wheelchair</h3>
+      <p>Accessible mobility with safe navigation assistance.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Hand</h3>
+      <p>Artificial hand research with touch and pressure sensing.</p>
+    </div>
+    <div class="card">
+      <h3>AI Rescue Drones</h3>
+      <p>Humanitarian search, disaster assessment, and rescue support.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Satellites</h3>
+      <p>Future satellite research for communication and disaster awareness.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Radio</h3>
+      <p>Emergency communication and public information systems.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Food Stores</h3>
+      <p>Technology to help communities access affordable food.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Phone & Watch</h3>
+      <p>Our future connected personal technology ecosystem.</p>
+    </div>
+    <div class="card">
+      <h3>LARC AI Robotics</h3>
+      <p>Intelligent machines designed to assist people safely.</p>
+    </div>
+  </div>
 </div>
 </section>
 
-<section id="principles">
-<h2 class="section-title">Our Promise and Principles</h2>
-<div class="grid">
-<div class="card">
-<h3>People First</h3>
-<p>Build products that solve real problems and help people.</p>
-</div>
-<div class="card">
-<h3>Safety First</h3>
-<p>Test carefully. Use independent safety systems, manual overrides and qualified engineering.</p>
-</div>
-<div class="card">
-<h3>Affordable Technology</h3>
-<p>Work toward making useful technology accessible to more people.</p>
-</div>
-<div class="card">
-<h3>Honesty</h3>
-<p>Be clear about what is an idea, a prototype, a tested product or a certified product.</p>
-</div>
-<div class="card">
-<h3>Privacy and Security</h3>
-<p>Respect people's information and protect connected systems.</p>
-</div>
-<div class="card">
-<h3>Opportunity for Everyone</h3>
-<p>Support learning, independence, communities and future generations.</p>
-</div>
+<section id="how">
+<div class="container">
+  <h2 class="section-title">How We Will Build It</h2>
+  <p class="section-intro">
+    Big vision. Responsible development. One project at a time.
+  </p>
+
+  <div class="grid steps">
+    <div class="card">
+      <h3>Research</h3>
+      <p>Study technology, human needs, and safety requirements.</p>
+    </div>
+    <div class="card">
+      <h3>Design</h3>
+      <p>Create detailed blueprints and project specifications.</p>
+    </div>
+    <div class="card">
+      <h3>Build</h3>
+      <p>Develop prototypes and secure software systems.</p>
+    </div>
+    <div class="card">
+      <h3>Test & Protect</h3>
+      <p>Perform independent safety, security, and reliability testing.</p>
+    </div>
+    <div class="card">
+      <h3>Work Together</h3>
+      <p>Partner with qualified experts and authorized organizations.</p>
+    </div>
+  </div>
 </div>
 </section>
 
-<section id="roadmap">
-<h2 class="section-title">The Almighty Master Plan</h2>
-<p class="intro">
-  A long-term vision built through practical steps, careful planning,
-  responsible partnerships and hard work.
-</p>
+<section class="dark-section" id="safety">
+<div class="container">
+  <h2 class="section-title">Our Human Safety Promise</h2>
+  <div class="highlight">
+    <ul>
+      <li>Human life comes first.</li>
+      <li>AI supports people rather than replacing responsible human judgment.</li>
+      <li>No autonomous weapons or automated decisions to use force.</li>
+      <li>Protect personal information and respect privacy.</li>
+      <li>Require independent testing before safety-critical deployment.</li>
+      <li>Work with legitimate emergency services and qualified experts.</li>
+      <li>Make technology accessible and affordable whenever possible.</li>
+    </ul>
+  </div>
 
-<div class="timeline">
-<div class="step">
-<h3>STEP 1 — Complete the Master Blueprints</h3>
-<p>Document all eight divisions, products, concepts, needs, risks and development requirements.</p>
-</div>
-<div class="step">
-<h3>STEP 2 — Build the Business Foundation</h3>
-<p>Develop the website, customer intake, Airtable records, business processes and affordable services.</p>
-</div>
-<div class="step">
-<h3>STEP 3 — Develop LARC AI CORE</h3>
-<p>Begin with software, learning tools, secure services and working demonstrations using existing technology.</p>
-</div>
-<div class="step">
-<h3>STEP 4 — Choose First Prototypes</h3>
-<p>Start with affordable software and simple prototypes before expensive hardware projects.</p>
-</div>
-<div class="step">
-<h3>STEP 5 — Work With Qualified Partners</h3>
-<p>Build relationships with engineers, universities, manufacturers, researchers and safety specialists.</p>
-</div>
-<div class="step">
-<h3>STEP 6 — Test and Improve</h3>
-<p>Conduct appropriate safety, usability, privacy, engineering and performance testing.</p>
-</div>
-<div class="step">
-<h3>STEP 7 — Certifications and Approval</h3>
-<p>Obtain required regulatory approvals and certifications before offering regulated products or services.</p>
-</div>
-<div class="step">
-<h3>STEP 8 — Launch and Grow</h3>
-<p>Introduce products responsibly, listen to customers, improve quality and expand when financially ready.</p>
-</div>
-<div class="step">
-<h3>STEP 9 — Help Communities Worldwide</h3>
-<p>Continue working toward affordable technology, education, accessibility and opportunities for people around the world.</p>
-</div>
+  <div class="notice">
+    <strong>Emergency notice:</strong>
+    LARC AI is currently a development project, not an emergency
+    service. If you face an immediate threat, contact your local
+    emergency number. In the United States, call 911.
+  </div>
 </div>
 </section>
 
-<section id="future">
-<div class="highlight center">
-<h2 class="blue">Our Future Vision</h2>
-<p>
-  Larcarlos Tech World is being built as a technology company
-  with a long-term vision across artificial intelligence,
-  robotics, mobility, human assistance, communications,
-  cybersecurity, smart living, food systems and space research.
-</p>
-<p>
-  We will not try to build everything at once.
-  We will learn, plan, develop, test and grow responsibly.
-</p>
-<p class="quote">"Learned Today — Build Tomorrow."</p>
+<section id="about">
+<div class="container">
+  <h2 class="section-title">About Larcarlos Tech World</h2>
+  <p class="section-intro">
+    A technology company built around a vision of helping people
+    through innovation, learning, and responsible development.
+  </p>
+  <div class="highlight">
+    <h2 class="blue">Learned Today — Build Tomorrow.</h2>
+    <p>
+      We are starting with ideas, education, research, and practical
+      projects. Our goal is to turn those ideas into real technology
+      that improves lives.
+    </p>
+    <br>
+    <p>
+      We believe a better future is something we build together.
+    </p>
+  </div>
 </div>
 </section>
 
-<section id="contact">
-<h2 class="section-title">Contact Larcarlos Tech World</h2>
-<p class="intro">
-  Have a question, business idea or interest in working with us?
-  We welcome conversations about responsible technology and helping people.
-</p>
-<div class="highlight center">
-<h3 class="blue">Larcarlos Tech World</h3>
-<p>Founder: Larcarlos Moss</p>
-<p>Email: <a class="blue" href="mailto:lacarlosmoss9@gmail.com">lacarlosmoss9@gmail.com</a></p>
-<a class="button" href="mailto:lacarlosmoss9@gmail.com?subject=LARC%20AI%20Project%20Inquiry">Email Our Company</a>
+<section class="dark-section" id="contact">
+<div class="container">
+  <h2 class="section-title">Contact Larcarlos Tech World</h2>
+  <p class="section-intro">
+    Have an idea, partnership opportunity, or technology project?
+    We would love to hear from you.
+  </p>
+
+  <form action="mailto:lacarlosmoss9@gmail.com"
+        method="post" enctype="text/plain">
+    <label for="name">Your Name</label>
+    <input id="name" name="Name" required>
+
+    <label for="email">Your Email</label>
+    <input id="email" type="email" name="Email" required>
+
+    <label for="service">Project Area</label>
+    <select id="service" name="Project">
+      <option>Global Peace & Protection</option>
+      <option>AI Human Technology</option>
+      <option>AI Robotics</option>
+      <option>Cybersecurity</option>
+      <option>Satellite & Communications</option>
+      <option>Emergency Radio</option>
+      <option>Food & Essential Supplies</option>
+      <option>Community & Mobility</option>
+      <option>Business Partnership</option>
+      <option>Other</option>
+    </select>
+
+    <label for="message">Tell Us About Your Idea</label>
+    <textarea id="message" name="Message" rows="5" required></textarea>
+
+    <button class="btn" type="submit">Send Project Request</button>
+    <p class="small">
+      This starter form uses your email application.
+      A secure online submission system will be connected later.
+    </p>
+  </form>
+
+  <p style="text-align:center;margin-top:25px">
+    Email: <a href="mailto:lacarlosmoss9@gmail.com">
+    lacarlosmoss9@gmail.com</a>
+  </p>
 </div>
 </section>
 
 </main>
 
 <footer>
-<p><strong>LARC AI — The Complete Human Technology Project</strong></p>
-<p>Larcarlos Tech World</p>
-<p>Learned Today — Build Tomorrow.</p>
-<p>Built with purpose. Guided by faith. Focused on helping people.</p>
-<p class="small">
-All products and technologies described here are concepts or development goals
-unless specifically identified as completed, tested and approved.
-</p>
-<p class="small">© 2026 Larcarlos Tech World. All rights reserved.</p>
+  <h2 class="blue">LARCARLOS TECH WORLD</h2>
+  <p>LARC AI — The Complete Human Technology Project</p>
+  <p>Global Peace • Human Technology • Innovation • Protection</p>
+  <br>
+  <p>Learned Today — Build Tomorrow.</p>
+  <p class="small">
+    © 2026 Larcarlos Tech World. All rights reserved.
+  </p>
 </footer>
 
 </body>
 </html>
+
 
 
 
